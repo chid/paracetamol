@@ -1,0 +1,65 @@
+{
+  "drug": "paracetamol",
+  "synonyms": ["acetaminophen", "APAP", "N-acetyl-p-aminophenol"],
+  "atc_code": "N02BE01",
+  "molecular_formula": "C8H9NO2",
+  "molecular_weight_g_per_mol": 151.16,
+  "metabolism": {
+    "primary_site": "liver",
+    "pathways": [
+      {
+        "name": "glucuronidation",
+        "fraction_therapeutic_dose_percent": [45, 65],
+        "enzymes": ["UGT1A1", "UGT1A6", "UGT1A9"],
+        "products": ["paracetamol-glucuronide"],
+        "toxicity_relevance": "non_toxic_eliminated_renally"
+      },
+      {
+        "name": "sulphation",
+        "fraction_therapeutic_dose_percent": [20, 40],
+        "enzymes": ["SULT1A1", "SULT1A3"],
+        "products": ["paracetamol-sulphate"],
+        "toxicity_relevance": "non_toxic_dominant_in_children",
+        "notes": "Saturable at higher doses"
+      },
+      {
+        "name": "cyp_oxidation",
+        "fraction_therapeutic_dose_percent": [5, 10],
+        "enzymes": ["CYP2E1", "CYP3A4", "CYP1A2"],
+        "products": ["NAPQI"],
+        "toxicity_relevance": "primary_toxic_pathway",
+        "detoxification": {
+          "mechanism": "glutathione_conjugation",
+          "products": ["paracetamol-cysteine", "paracetamol-mercapturate"]
+        }
+      },
+      {
+        "name": "renal_excretion_unchanged",
+        "fraction_therapeutic_dose_percent": [1, 5],
+        "notes": "Minor pathway"
+      }
+    ],
+    "saturation_behavior": {
+      "in_overdose": "Glucuronidation and sulphation saturate; CYP fraction grows; GSH depletes; NAPQI accumulates and binds mitochondrial proteins",
+      "ratio_threshold_GSH_depletion_percent": 70
+    }
+  },
+  "toxicodynamics": {
+    "key_steps": [
+      "NAPQI formation",
+      "GSH depletion below ~30%",
+      "Protein adduct formation on mitochondrial proteins",
+      "JNK activation and mitochondrial translocation",
+      "Mitochondrial oxidative and nitrosative stress",
+      "Bax and Drp1 translocation triggering mitochondrial fission",
+      "Mitochondrial membrane permeability transition",
+      "Centrilobular hepatocellular necrosis"
+    ],
+    "antidote": {
+      "name": "N-acetylcysteine",
+      "mechanism": "Replenishes intracellular glutathione substrate",
+      "ideal_window_hours": 8,
+      "still_beneficial_late": true
+    }
+  }
+}

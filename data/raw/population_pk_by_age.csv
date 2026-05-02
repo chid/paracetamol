@@ -1,0 +1,13 @@
+age_group,age_descriptor,postmenstrual_age_weeks,clearance_L_per_h_per_70kg,volume_central_L_per_70kg,volume_peripheral_L_per_70kg,half_life_h,fraction_glucuronidation_pct,fraction_sulphation_pct,source_key,notes
+preterm_neonate,28_weeks_PMA,28,0.74,69.9,22.7,11.0,15,55,anderson_holford_popPK_2008,Standardised to 70 kg via allometric scaling
+term_neonate,40_weeks_PMA,40,5.0,51.9,22.7,7.0,20,55,allegaert_pediatrics_2011,IV paracetamol in neonates
+neonate_post_birth,birth_to_4wk,42,7.7,51.9,22.7,4.5,25,55,allegaert_pediatrics_2011,~62% of older child clearance
+infant_3_months,3_months,52,8.5,45.0,20.0,3.5,30,50,anderson_holford_popPK_2008,
+infant_6_months,6_months,64,10.0,42.0,18.0,2.8,35,50,anderson_holford_popPK_2008,Reaches ~80% of child by 6 months
+infant_1_year,1_year,90,10.8,40.0,17.0,2.5,40,45,anderson_holford_popPK_2008,~90% adult capacity
+child_5_years,5_years,300,12.0,38.0,16.0,2.2,50,40,anderson_holford_popPK_2008,
+child_10_years,10_years,560,13.5,36.0,15.0,2.1,55,35,anderson_holford_popPK_2008,
+adolescent_16_years,16_years,872,14.3,35.0,15.0,2.0,60,30,anderson_holford_popPK_2008,Approaches adult ratio
+adult,adult,>1000,12.0,42.0,15.0,2.5,55,30,statpearls_2024,2:1 glucuronide:sulphate adult ratio
+elderly_70_years,elderly,>1000,9.0,45.0,15.0,3.0,50,30,inflammopharmacology_2013,Reduced clearance with age
+hepatic_impairment_adult,adult_hepatic,>1000,5.0,42.0,15.0,5.5,40,30,inflammopharmacology_2013,Variable; depends on severity

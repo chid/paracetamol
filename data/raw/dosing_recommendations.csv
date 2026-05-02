@@ -1,0 +1,12 @@
+population,route,single_dose_mg,single_dose_mg_per_kg,dose_interval_hours,max_daily_mg,max_daily_mg_per_kg,source_key,notes
+adult_standard,oral,500-1000,,4-6,4000,,nhs_2025,Standard OTC adult dosing
+adult_older_or_low_weight,oral,500,,6,3000,,guideline_review_2021,Common reduction for >65y or <50kg
+adult_hepatic_impairment_mild_moderate,oral,500,,6,2000-3000,,guideline_review_2021,Individualise; avoid in severe disease
+adult_chronic_use,oral,500-1000,,6-8,2600-3000,,guideline_review_2021,Lower ceiling than acute use to reduce risk
+child_3mo_to_12y,oral,,10-15,4-6,,75,pediatric_review_2015,Cap absolute dose at 4g
+infant_under_3mo,oral,,5-10,6-8,,40-60,pediatric_review_2015,Lower clearance reduce dose and frequency
+neonate,oral,,5-10,8-12,,30,pediatric_review_2015,Use only with clinical guidance
+adult_iv,intravenous,1000,15,4-6,4000,60,emc_2024,IV form; 15 min infusion typical
+adult_rectal,rectal,500-1000,,4-6,4000,,statpearls_2024,Bioavailability lower than oral
+overdose_threshold_acute,oral,7500-10000,150,,,,statpearls_2024,Doses above which serious toxicity likely
+overdose_potentially_fatal,oral,12000,200,,,,statpearls_2024,Without timely NAC therapy

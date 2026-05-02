@@ -1,0 +1,15 @@
+parameter,value_low,value_high,unit,population,source_key,notes
+oral_bioavailability,63,89,percent,healthy_adult,statpearls_2024,Wide range due to first-pass effects and formulation
+tmax_immediate_release,0.5,2.0,hours,healthy_adult,statpearls_2024,Faster with liquid formulations
+tmax_extended_release,1.0,4.0,hours,healthy_adult,statpearls_2024,Modified-release matrix delays peak
+plasma_protein_binding,10,25,percent,healthy_adult,statpearls_2024,Low binding; rises in overdose
+volume_of_distribution,0.8,1.0,L_per_kg,healthy_adult,statpearls_2024,Approximates total body water
+elimination_half_life,2.0,3.0,hours,healthy_adult,statpearls_2024,Prolonged in hepatic impairment and overdose
+elimination_half_life,4.0,8.0,hours,hepatic_impairment,inflammopharmacology_2013,Variable depending on severity
+elimination_half_life,1.5,3.5,hours,pediatric_over_3mo,pediatric_review_2015,Age-dependent
+elimination_half_life,3.5,7.0,hours,neonate,pediatric_review_2015,Immature glucuronidation pathway
+clearance,0.20,0.35,L_per_h_per_kg,healthy_adult,statpearls_2024,Hepatic-dominant
+fraction_glucuronidation,45,65,percent,healthy_adult,inflammopharmacology_2013,UGT1A1 UGT1A6 UGT1A9
+fraction_sulphation,20,40,percent,healthy_adult,inflammopharmacology_2013,SULT1A1 dominant in adults; higher in children
+fraction_cyp_oxidation,5,10,percent,healthy_adult,inflammopharmacology_2013,Pathway producing NAPQI
+fraction_unchanged_urine,1,5,percent,healthy_adult,inflammopharmacology_2013,Minor route

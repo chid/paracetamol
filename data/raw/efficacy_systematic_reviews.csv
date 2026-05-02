@@ -1,0 +1,15 @@
+condition,evidence_quality,direction_of_effect,effect_magnitude,n_trials_pooled,source_key,notes
+knee_or_hip_osteoarthritis,high,positive,modest,~10,abdel_shaheed_mja_2021,Statistically significant but small clinical effect
+post_craniotomy_pain,high,positive,modest,~5,abdel_shaheed_mja_2021,Useful adjunct
+tension_type_headache,moderate,positive,clinically_meaningful,multiple,abdel_shaheed_mja_2021,First-line OTC
+perineal_pain_postpartum,moderate,positive,clinically_meaningful,multiple,abdel_shaheed_mja_2021,Effective for short-term relief
+acute_low_back_pain,high,null,no_effect,3,abdel_shaheed_mja_2021,Not better than placebo in major RCTs
+chronic_low_back_pain,low,inconclusive,unclear,few,abdel_shaheed_mja_2021,Insufficient evidence
+dental_pain_postoperative,moderate,positive,modest,multiple,guideline_review_2021,Often combined with NSAID
+migraine_acute,moderate,positive,modest,multiple,guideline_review_2021,Less effective than triptans
+fever_pediatric,high,positive,clinically_meaningful,many,pediatric_review_2015,Reliable antipyretic
+post_surgical_pain_general,moderate,positive,modest,many,guideline_review_2021,Component of multimodal analgesia
+cancer_pain,low,inconclusive,unclear,few,abdel_shaheed_mja_2021,WHO step 1 but evidence base thin
+neuropathic_pain,low,null,no_effect,few,abdel_shaheed_mja_2021,Not recommended
+dysmenorrhea,moderate,positive,modest,multiple,guideline_review_2021,Less effective than NSAIDs
+common_cold_symptoms,low,positive,modest,multiple,guideline_review_2021,Symptomatic relief only
